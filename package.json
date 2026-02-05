@@ -1,0 +1,31 @@
+{
+  "name": "@yuv24793/mcp-weather-server",
+  "version": "1.0.2",
+  "mcpName": "io.github.yuv24793/weather",
+  "main": "index.js",
+  "type": "module",
+  "bin": {
+    "weather": "./build/index.js"
+  },
+  "scripts": {
+    "build": "tsc && node -e \"require('fs').chmodSync('build/index.js', '755')\""
+  },
+  "files": [
+    "build"
+  ],
+  "keywords": [],
+  "author": "yuv24793",
+  "license": "ISC",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yuv24793/mcp-weather-server.git"
+  },
+  "description": "An MCP server for weather information.",
+  "devDependencies": {
+    "@types/node": "^22.19.2",
+    "typescript": "^5.9.3"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.24.3"
+  }
+}
